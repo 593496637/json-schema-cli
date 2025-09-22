@@ -1,0 +1,27 @@
+{
+  "name": "my-ai-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "lkk-gen": "./bin/cli.js",
+    "youbug": "./bin/youbug.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "@darkobits/lolcatjs": "^4.0.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.1",
+    "figlet": "^1.9.3",
+    "inquirer": "^12.9.6",
+    "ora": "^9.0.0",
+    "quicktype-core": "^23.2.6"
+  }
+}
